@@ -41,7 +41,7 @@ class UserEntity extends Drago\Database\Entity
 
 ## Example repository
 ```php
-class UserRepository extends Connection
+class UserRepository extends Database
 {
 	use Repository;
 
