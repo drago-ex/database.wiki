@@ -1,4 +1,9 @@
-## Example entity
+**Entity class**
+
+- Drago\Database\Entity
+- Drago\Database\EntityOracle
+
+**Example entity**
 ```php
 class UserEntity extends Drago\Database\Entity
 {
