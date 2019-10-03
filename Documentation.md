@@ -2,6 +2,11 @@
 
 - Drago\Database\Connect
 
+Method for creating queries.
+```php
+$this->db
+```
+
 **Entity class**
 
 - Drago\Database\Entity
