@@ -7,11 +7,6 @@ Method for creating queries.
 $this->db
 ```
 
-**Entity class**
-
-- Drago\Database\Entity
-- Drago\Database\EntityOracle
-
 **Entity**
 - [SampleEntity.php](https://github.com/drago-ex/database/blob/master/examples/SampleEntity.php)
 
