@@ -16,5 +16,5 @@ $this->db
 **Without an entity, repository in presenter**
 - [SamplePresenter.php](https://github.com/drago-ex/database/blob/master/examples/SamplePresenter.php)
 
-**Dibi documentation**
+**Documentation**
 - [Dibi - smart database layer](https://github.com/dg/dibi)
