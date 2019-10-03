@@ -1,3 +1,7 @@
+**Database connection **
+
+- Drago\Database\Connect
+
 **Entity class**
 
 - Drago\Database\Entity
