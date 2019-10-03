@@ -1,4 +1,4 @@
-**Database class connection**
+**Database connection class**
 
 - Drago\Database\Connect
 
