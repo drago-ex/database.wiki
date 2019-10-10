@@ -10,6 +10,10 @@ $this->db
 **Entity**
 - [SampleEntity.php](https://github.com/drago-ex/database/blob/master/examples/SampleEntity.php)
 
+**Entity for Oracle database**
+- [SampleEntity.php](https://github.com/drago-ex/database/blob/master/examples/SampleOracleEntity.php)
+
+
 **Repository**
 - [SampleRepository.php](https://github.com/drago-ex/database/blob/master/examples/SampleRepository.php)
 
