@@ -11,7 +11,7 @@ $this->db
 - [SampleEntity.php](https://github.com/drago-ex/database/blob/master/examples/SampleEntity.php)
 
 **Entity for Oracle database**
-- [SampleEntity.php](https://github.com/drago-ex/database/blob/master/examples/SampleOracleEntity.php)
+- [SampleOracleEntity.php](https://github.com/drago-ex/database/blob/master/examples/SampleOracleEntity.php)
 
 
 **Repository**
