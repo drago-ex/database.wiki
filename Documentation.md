@@ -1,4 +1,4 @@
-**Database connection class**
+**Database connect**
 
 - Drago\Database\Connect
 
@@ -7,18 +7,14 @@ Method for creating queries.
 $this->db
 ```
 
-**Entity**
-- [SampleEntity.php](https://github.com/drago-ex/database/blob/master/examples/SampleEntity.php)
+**MySQL**
+- [Entity.php](https://github.com/drago-ex/database/blob/master/examples/mysqli/Entity.php)
 
-**Entity for Oracle database**
-- [SampleOracleEntity.php](https://github.com/drago-ex/database/blob/master/examples/SampleOracleEntity.php)
-
+**Oracle**
+- [Entity.php](https://github.com/drago-ex/database/blob/master/examples/oracle/Entity.php)
 
 **Repository**
-- [SampleRepository.php](https://github.com/drago-ex/database/blob/master/examples/SampleRepository.php)
-
-**Without an entity, repository in presenter**
-- [SamplePresenter.php](https://github.com/drago-ex/database/blob/master/examples/SamplePresenter.php)
+- [Repository.php](https://github.com/drago-ex/database/blob/master/examples/mysqli/Repository.php)
 
 **Documentation**
 - [Dibi - smart database layer](https://github.com/dg/dibi)
