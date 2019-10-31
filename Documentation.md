@@ -11,7 +11,7 @@ $this->db
 - [Entity.php](https://github.com/drago-ex/database/blob/master/examples/Entity.php)
 
 **Oracle (For convert UPPER to lower keywords)**
-- [Entity.php](https://github.com/drago-ex/database/blob/master/examples/EntityConvertor.php)
+- [EntityConvertor.php](https://github.com/drago-ex/database/blob/master/examples/EntityConvertor.php)
 
 
 **Documentation**
