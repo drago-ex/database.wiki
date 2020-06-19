@@ -46,8 +46,6 @@ $this->repository->discover('email', 'email@email.com');
 
 **Search for a record by id**
 
-However, you must have the column name set for id in your own Repository ```public $columnId = 'columnId';```
-
 ```php
 $this->repository->discoverId(1);
 ```
