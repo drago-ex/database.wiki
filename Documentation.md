@@ -8,10 +8,16 @@ $this->db
 ```
 
 **MySQL**
-- [Entity.php](https://github.com/drago-ex/database/blob/master/examples/Entity.php) (If you use an entity, don't forget to add extends **Drago\Database\Entity**)
+
+If you use an entity, don't forget to add extends **Drago\Database\Entity**
+
+- [Entity.php](https://github.com/drago-ex/database/blob/master/examples/Entity.php)
 
 **Oracle**
-- [EntityConverter.php](https://github.com/drago-ex/database/blob/master/examples/EntityConverter.php) (For Oracle convert UPPER to lower keywords **Drago\Database\EntityConverter**)
+
+For Oracle convert UPPER to lower keywords **Drago\Database\EntityConverter**
+
+- [EntityConverter.php](https://github.com/drago-ex/database/blob/master/examples/EntityConverter.php)
 
 **Repository**
 - [Repository.php](https://github.com/drago-ex/database/blob/master/tests/Database/Repository/Mysql.php)
