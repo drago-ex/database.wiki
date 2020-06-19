@@ -8,7 +8,7 @@ $this->db
 ```
 
 **MySQL**
-- [Entity.php](https://github.com/drago-ex/database/blob/master/examples/Entity.php) (If you use an entity, don't forget to add extends Drago\Database\Entity)
+- [Entity.php](https://github.com/drago-ex/database/blob/master/examples/Entity.php) (If you use an entity, don't forget to add extends **Drago\Database\Entity**)
 
 **Oracle (For convert UPPER to lower keywords)**
 - [EntityConverter.php](https://github.com/drago-ex/database/blob/master/examples/EntityConverter.php)
