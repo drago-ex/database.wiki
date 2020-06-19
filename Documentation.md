@@ -84,11 +84,15 @@ public function saveFormData(FormData $data)
 }
 ```
 
-**Entity or form data Generator**
+**Entity Generator**
 
 If you want to create entities manually, you can generate them.
 
 [https://github.com/drago-ex/generator](https://github.com/drago-ex/generator)
+
+**Form data Generator**
+
+[https://github.com/drago-ex/generator-form-data](https://github.com/drago-ex/generator-form-data))
 
 **Documentation**
 - [Dibi - smart database layer](https://github.com/dg/dibi)
