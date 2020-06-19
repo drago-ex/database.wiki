@@ -84,7 +84,7 @@ public function saveFormData(FormData $data)
 }
 ```
 
-**Entity Generator**
+**Entity or form data Generator**
 
 If you want to create entities manually, you can generate them.
 
