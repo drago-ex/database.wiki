@@ -20,7 +20,7 @@ $this->db
 ***
 **Basic methods in Repository**
 
-The repository is Trait, so in the custom Repository you use use Repository and set properties.
+The repository is Trait, so in the custom Repository you use Repository and set properties.
 
 ```php
 public $table = 'table';
