@@ -71,7 +71,7 @@ It will be ideal if I create a save method. It will take care of whether to inse
 ```php
 public function save(Entity $entity)
 {
-	return $this->put($entity->getModify(), $entity->getUserId());
+	return $this->put($entity->getModify(), $entity->getSampleId());
 }
 ```
 
@@ -80,7 +80,7 @@ public function save(Entity $entity)
 ```php
 public function saveFormData(FormData $data)
 {
-	return $this->put($data->toArray(), $data->sampleId ?? null);
+	return $this->put($data->toArray(), $data->getSampleId() ?? null);
 }
 ```
 
