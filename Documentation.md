@@ -16,7 +16,7 @@ $this->db
 **Repository**
 - [Repository.php](https://github.com/drago-ex/database/blob/master/tests/Database/Repository/Mysql.php)
 
-** Entity Generator **
+**Entity Generator**
 If you want to create entities manually, you can generate them.
 
 [https://github.com/drago-ex/generator](https://github.com/drago-ex/generator)
